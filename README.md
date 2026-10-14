@@ -8,6 +8,7 @@ Based in Jabalpur, India. I specialize in personal branding, strategic video edi
 
 ### 🌐 Official Links & Profiles
 - 🌐 **Official Website:** [Google Sites Landing Page](https://sites.google.com/view/shireeshraibole/home)
+- 👤 **About Me:** [about.me/shireeshraibole](https://about.me/shireeshraibole)
 - 💼 **LinkedIn:** [Shireesh Raibole](https://www.linkedin.com/in/shireesh-raibole)
 - 📸 **Instagram:** [@shireeshraibole](https://instagram.com/shireeshraibole)
 - 📺 **YouTube:** [@shireeshraibole](https://www.youtube.com/@shireeshraibole)
