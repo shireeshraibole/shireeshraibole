@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Shireesh Raibole 👋
 
-<!--
-**shireeshraibole/shireeshraibole** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Personal Branding & Social Media Strategist** | **Travel & Lifestyle Content Creator**
 
-Here are some ideas to get you started:
+Based in Jabalpur, India. I specialize in personal branding, strategic video editing, and high-impact visual storytelling for founders, creators, and brands.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌐 Official Links & Profiles
+- 🌐 **Official Website:** [Google Sites Landing Page](https://sites.google.com/view/shireeshraibole/home)
+- 💼 **LinkedIn:** [Shireesh Raibole](https://www.linkedin.com/in/shireesh-raibole)
+- 📸 **Instagram:** [@shireeshraibole](https://instagram.com/shireeshraibole)
+- 📺 **YouTube:** [@shireeshraibole](https://www.youtube.com/@shireeshraibole)
+- 🐦 **X (Twitter):** [@RaiboleShireesh](https://x.com/RaiboleShireesh)
+- 🔗 **All Links:** [Linktree Profile](https://linktr.ee/shireeshraibole)
